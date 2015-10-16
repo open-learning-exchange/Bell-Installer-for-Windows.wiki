@@ -96,16 +96,16 @@ __**The black cmd.exe window will begin to display activity.  Wait until the win
 52. When the cmd.exe window has completed all activities, Firefox will launch and automatically take you to your community BeLL Configurations page.  At this page, please enter information as follows:  
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551950/48f65b50-741e-11e5-896a-ed05fdc373b4.png)
-Name: Enter the CommunityName  
+__**Name:**__ Enter the **"CommunityName"**  
 Capitalize the first letter and do not add a space if there is more than one word i.e., Boston  
-Code: Enter the communityname  
+__**Code:**__ Enter the **"communityname"**   
 Use all lowercase letters and do not add a space if there is more than one word i.e., boston  
-Type: Select “community” from the drop-down menu  
-Region: Enter the Region in which the community is located. This might be a particular state or province within a country or may be the name of a project within a nation. Discuss this with your Nation Manager. i.e., Massachusetts  
-Nation Name: Enter the nationbell name that is associated with the Community i.e., earthbell  
-Nation Url: Type the nationbell’s url: [nationbell].ole.org:[nation’s port number] i.e., earthbell.ole.org:5991  
-Version & Notes:  Leave these fields blank  
-Available Languages: Select English  
-Current Language: Leave this field blank  
-53. Once you have entered all information as outlined in Step 52, click the Submit Configurations button.  A window will display indicating that the Configurations were successfully saved.  Click the Okay button.  
-54. Congratulations! You have successfully installed your community BeLL.  Please note: A “MyBell” icon is now displayed on the computer’s desktop - please double-click this button to navigate to your community BeLL in the future.  
+__**Type:**__ Select **"community"** from the drop-down menu    
+__**Region:**__ Enter the Region in which the community is located. This might be a particular state or province within a country or may be the name of a project within a nation. Discuss this with your Nation Manager. i.e., Massachusetts  
+__**Nation Name:**__ Enter the nationbell name that is associated with the Community i.e., earthbell  
+__**Nation Url:**__ Type the nationbell’s url: [nationbell].ole.org:[nation’s port number] i.e., earthbell.ole.org:5991  
+__**Version & Notes:**__ Leave these fields blank  
+__**Available Languages:**__ Select English  
+__**Current Language:**__ Leave this field blank  
+53. Once you have entered all information as outlined in Step 52, click the __**Submit Configurations button**__.  A window will display indicating that the Configurations were successfully saved.  Click the Okay button.  
+54. __**Congratulations!**__ You have successfully installed your community BeLL.  __**Please note: A “MyBell” icon is now displayed on the computer’s desktop**__ - please double-click this button to navigate to your community BeLL in the future.  
