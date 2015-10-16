@@ -59,8 +59,14 @@ __**Uninstall Instructions:**__
 17. Open the Downloads folder again, Double-click the __**Bell-Installer-for-Windows-1.0.36**__ folder.  
 18. Double-click the __**install.bat**__ file  
 A black cmd.exe window will appear on the screen.  Do not close this window - it must remain open throughout this entire installation process.  
-19. 
-20.
-21.
-22.
-23.
+19. A __**Node.js Setup Wizard**__ window will display.  Click the __**Next**__ button.  
+20. The next window will ask you to accept the __**Node.js**__ End User Agreement.  Check the __**Checkbox**__ to the left of “I accept the terms in the License Agreement”.  Then click the __**Next**__ button.  
+21. When the next window displays, click the __**Next**__ button  
+22. When the next window displays, click the __**Next**__ button
+23. When the next window displays, click the __**Install**__ button  
+24.
+25.
+26.
+27.
+28.
+29.
