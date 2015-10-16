@@ -2,7 +2,7 @@
 2. Open Mozilla Firefox browser 
 3. Go to this site: https://github.com/open-learning-exchange  
 
-![](https://cloud.githubusercontent.com/assets/5295641/10550772/d11658f8-7416-11e5-97e1-448324fc21d7.png)
+![](https://cloud.githubusercontent.com/assets/5295641/10550865/62d9e93a-7417-11e5-8e49-50752dcf583d.png)
 
 4. Click the _**release**_ button:
 
