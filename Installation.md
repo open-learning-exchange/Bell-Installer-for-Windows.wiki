@@ -13,4 +13,8 @@
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551006/2fca1532-7418-11e5-911d-138c66791969.png)
 
-7.
+7. When the download prompt pops up, select Open with __**7Zip File Manager**__, and click __**OK**__
+
+![](https://cloud.githubusercontent.com/assets/5295641/10551052/8eeeb20c-7418-11e5-9595-0f9a3e7ce329.png)
+
+8. 
