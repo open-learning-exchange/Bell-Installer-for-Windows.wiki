@@ -1,4 +1,7 @@
 #Pre-requisites:
+fdsafsdfsfasd  
+
+
     1. Make sure you have *Mozilla Firefox* installed in your system.
     2. Uninstall *CouchDB* (*Apache CouchDB*) and *Node.js* from the system if they are already installed.
         - Start >>> Control Panel >>> Uninstall a Program
