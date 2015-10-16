@@ -18,11 +18,14 @@
 8. When the 7Zip File Manager opens, select the __**“Bell-Installer…”**__ file and click the __**Extract**__ button
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551080/df10f7d6-7418-11e5-9a99-b9d0a045b750.png)
-9. When the prompt window shows up, ensure that the Downloads folder from the drop-down menu is selected and click Ok.
+9. When the prompt window shows up, ensure that the Downloads folder from the __**drop-down menu**__ is selected and click __**Ok**__.
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551135/2e0cae0c-7419-11e5-9867-a148a8bf54f2.png)
 
 The following window will display, please wait until the files finish copying:
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551150/5920c4fc-7419-11e5-83bf-8a5dcfd3fd4c.png)
-10.
+10. Go to your Downloads file.  Double-click on the __**Bell-Installer-for-Windows-1.0.52**__ file file to open.
+
+![](https://cloud.githubusercontent.com/assets/5295641/10551215/ab20c9d2-7419-11e5-9133-d79f7f273524.png)
+11. 	
