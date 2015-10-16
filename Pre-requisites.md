@@ -1,5 +1,5 @@
 #Pre-requisites:
-1. Make sure you have *Mozilla Firefox* installed in your system.
+1. Make sure you have _**Mozilla Firefox**_ installed in your system.
 
 
     1. Make sure you have *Mozilla Firefox* installed in your system.
