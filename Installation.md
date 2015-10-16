@@ -64,9 +64,48 @@ A black cmd.exe window will appear on the screen.  Do not close this window - it
 21. When the next window displays, click the __**Next**__ button  
 22. When the next window displays, click the __**Next**__ button
 23. When the next window displays, click the __**Install**__ button  
-24.
-25.
-26.
-27.
-28.
-29.
+24. A window will display indicating that __**Node.js**__ is being installed on your computer.  At the bottom of your screen, you should see a __**flashing blue and yellow shield icon**__ - click this Icon.  
+25. When the next window displays, click the __**Yes**__ button  
+26. The Node.js Setup window will indicate that __**Node.js installation process**__ is occurring.  __**Do not click any buttons**__
+27. The Node.js Setup window will indicate that Node.js installation process has completed.  Click the __**Finish**__ button.  
+28. When the next window displays, click the __**Yes**__ button  
+29. The __**Apache CouchDB Setup Window**__ will appear.  Click the __**Next**__ button.   
+30. The next window will ask you to __**accept**__ the Apache CouchDB License Agreement.  Select the __**Circle**__ to the left of “I accept the agreement”.  Then click the __**Next**__ button.  
+31. When the next window displays, click the __**Next**__ button.  
+32. When the next window displays, click the __**Next**__ button.  
+33. When the next window displays, click the __**Next**__ button.  It is important that you do __**NOT un-select the two checkboxes - leave them selected**__  
+34. When the next window displays, click the __**Install**__ button.  
+35. When the next window displays, click the __**Finish**__ button.  
+36. At the bottom of your screen, you should see a __**flashing blue and yellow shield icon**__ - click this Icon.  
+37. When the next window displays, click the __**Next**__ button.  
+38. When the next window displays, click the __**Next**__ button.  
+39. The next window will ask you to accept the __**GPL Ghostscript License Agreement**__.  Click the __**I Agree**__ button.  
+40. When the next window displays, click the __**Install**__ button.  
+41. When the next window displays, __**un-check**__ the Checkbox to the left of __**“Show Readme”**__.  Then click the __**Finish**__ button.  
+42. When the next window displays, click the __**Yes**__ button  
+43. A Setup Wizard window for __**GraphicsMagick**__.  Click the __**Next**__ button.  
+44. The next window will ask you to accept the __**GraphicsMagick__** License Agreement.  Select the __**Circle**__ to the left of “I accept the agreement”.  Then click the __**Next**__ button.  
+45. When the next window displays, click the __**Next**__ button.  
+46. When the next window displays, click the __**Next**__ button.  
+47. When the next window displays, click the __**Next**__ button.  
+48. When the next window displays, click the __**Next**__ button.  Do __**NOT**__ touch any of the checkboxes.  
+49. When the next window displays, click the __**Install**__ button.  
+50. When the next window displays, click the __**Next**__ button.  
+51. When the next window displays, __**un-check**__ the Checkbox to the left of “View index.html”.  Then click the __**Finish**__ button.  
+__**The black cmd.exe window will begin to display activity.  Wait until the window has completed all activities - this may take a few minutes.**__  
+52. When the cmd.exe window has completed all activities, Firefox will launch and automatically take you to your community BeLL Configurations page.  At this page, please enter information as follows:  
+
+![](https://cloud.githubusercontent.com/assets/5295641/10551950/48f65b50-741e-11e5-896a-ed05fdc373b4.png)
+Name: Enter the CommunityName  
+Capitalize the first letter and do not add a space if there is more than one word i.e., Boston  
+Code: Enter the communityname  
+Use all lowercase letters and do not add a space if there is more than one word i.e., boston  
+Type: Select “community” from the drop-down menu  
+Region: Enter the Region in which the community is located. This might be a particular state or province within a country or may be the name of a project within a nation. Discuss this with your Nation Manager. i.e., Massachusetts  
+Nation Name: Enter the nationbell name that is associated with the Community i.e., earthbell  
+Nation Url: Type the nationbell’s url: [nationbell].ole.org:[nation’s port number] i.e., earthbell.ole.org:5991  
+Version & Notes:  Leave these fields blank  
+Available Languages: Select English  
+Current Language: Leave this field blank  
+53. Once you have entered all information as outlined in Step 52, click the Submit Configurations button.  A window will display indicating that the Configurations were successfully saved.  Click the Okay button.  
+54. Congratulations! You have successfully installed your community BeLL.  Please note: A “MyBell” icon is now displayed on the computer’s desktop - please double-click this button to navigate to your community BeLL in the future.  
