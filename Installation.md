@@ -37,7 +37,7 @@ The following window will display, please wait until the files finish copying:
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551458/01d9dcae-741b-11e5-9be1-ca800b898d29.png)
 Uninstall Instructions:  
-    - A node.exe window will display.  Do not close this window.  
+    __**- A node.exe window will display.  Do not close this window. **__ 
     - Node.js Uninstall:  
     - Once the Prompt pops up, click Next  
     - Click the Remove button  
