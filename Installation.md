@@ -36,8 +36,8 @@ The following window will display, please wait until the files finish copying:
 13. __**if there is already a community installed on the laptop, double-click the uninstall.bat and follow the prompts to uninstall the existing community.  When uninstalled, continue on to step 13**__
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551458/01d9dcae-741b-11e5-9be1-ca800b898d29.png)
-Uninstall Instructions:
- __**   - A node.exe window will display.  Do not close this window.  
+Uninstall Instructions:  
+    - A node.exe window will display.  Do not close this window.  
     - Node.js Uninstall:  
     - Once the Prompt pops up, click Next  
     - Click the Remove button  
@@ -49,4 +49,4 @@ Uninstall Instructions:
     - Click the next Yes button  
     - You may be asked to restart the computer, click the Yes button, restart the computer  
     - Click the Okay button  
-    - You have successfully uninstalled.  Continue to Step 13 to install the new community.  __**
+    - You have successfully uninstalled.  Continue to Step 13 to install the new community. 
