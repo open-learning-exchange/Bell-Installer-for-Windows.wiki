@@ -33,7 +33,7 @@ The following window will display, please wait until the files finish copying:
 12. Double-click on the __**Bell-Installer-for-Windows-1.0.36**__ file to open.
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551423/d7614822-741a-11e5-9070-7bede8baaf54.png)
-13. __**if there is already a community installed on the laptop, double-click the uninstall.bat and follow the prompts to uninstall the existing community.  When uninstalled, continue on to step 13**__
+__**if there is already a community installed on the laptop, double-click the uninstall.bat and follow the prompts to uninstall the existing community.  When uninstalled, continue on to step 13**__
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551458/01d9dcae-741b-11e5-9be1-ca800b898d29.png)
 __**Uninstall Instructions:**__  
@@ -50,3 +50,7 @@ __**Uninstall Instructions:**__
     - You may be asked to restart the computer, click the Yes button, restart the computer  
     - Click the Okay button  
     - You have successfully uninstalled.  Continue to Step 13 to install the new community. 
+
+13. Double-click the __**build.bat file**__
+
+![](https://cloud.githubusercontent.com/assets/5295641/10551575/b6ff244a-741b-11e5-9a22-e452c411d2bd.png)
