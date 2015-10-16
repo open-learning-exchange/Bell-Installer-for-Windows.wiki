@@ -49,8 +49,18 @@ __**Uninstall Instructions:**__
     - Click the next Yes button  
     - You may be asked to restart the computer, click the Yes button, restart the computer  
     - Click the Okay button  
-    - You have successfully uninstalled.  Continue to Step 13 to install the new community. 
-
+    - You have successfully uninstalled.  Continue to Step 13 to install the new community.  
 13. Double-click the __**build.bat file**__
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551575/b6ff244a-741b-11e5-9a22-e452c411d2bd.png)
+14. When the next prompt displays, click the __**Yes**__ button
+15. When the 7-Zip Setup prompt displays, click the __**Install**__ button
+16. The 7-Zip Installer window will display. Click the __**Finish**__ button
+17. Open the Downloads folder again, Double-click the __**Bell-Installer-for-Windows-1.0.36**__ folder.
+18. Double-click the __**install.bat**__ file
+A black cmd.exe window will appear on the screen.  Do not close this window - it must remain open throughout this entire installation process.
+19. 
+20.
+21.
+22.
+23.
