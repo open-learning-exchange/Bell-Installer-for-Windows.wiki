@@ -21,5 +21,8 @@
 9. When the prompt window shows up, ensure that the Downloads folder from the drop-down menu is selected and click Ok.
 
 ![](https://cloud.githubusercontent.com/assets/5295641/10551135/2e0cae0c-7419-11e5-9867-a148a8bf54f2.png)
+
 The following window will display, please wait until the files finish copying:
+
 ![](https://cloud.githubusercontent.com/assets/5295641/10551150/5920c4fc-7419-11e5-83bf-8a5dcfd3fd4c.png)
+10.
