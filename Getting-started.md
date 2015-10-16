@@ -1,6 +1,6 @@
 Welcome to the getting started section of the Bell App Window installer. There are several steps involved in setting up the Bell App Window installer. The next few sections will guide you through setting up the installer.
 
-#Pre-requisites:
+###Pre-requisites:
 1. Make sure you have _**Mozilla Firefox**_ installed in your system.
 2. Uninstall _**CouchDB**_ (*Apache CouchDB*) and _**Node.js**_ from the system if they are already installed. 
     - Start >>> Control Panel >>> Uninstall a Program
